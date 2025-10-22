@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\2304613\\Downloads\\ConsoleApplication1\\",
+  "WorkspaceRootPath": "D:\\Portfolio\\UCA\\Year 3\\Advanced Games Programming\\3\\dsa-SiddPlus\\ConsoleApplication1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3B8EBD8B-BED6-4D29-A7D9-BDD4336B1FAF}|ConsoleApplication1\\ConsoleApplication1.vcxproj|C:\\Users\\2304613\\Downloads\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{3B8EBD8B-BED6-4D29-A7D9-BDD4336B1FAF}|ConsoleApplication1\\ConsoleApplication1.vcxproj|D:\\Portfolio\\UCA\\Year 3\\Advanced Games Programming\\3\\dsa-SiddPlus\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{3B8EBD8B-BED6-4D29-A7D9-BDD4336B1FAF}|ConsoleApplication1\\ConsoleApplication1.vcxproj|solutionrelative:ConsoleApplication1\\ConsoleApplication1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -18,17 +18,17 @@
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ConsoleApplication1.cpp",
-              "DocumentMoniker": "C:\\Users\\2304613\\Downloads\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp",
+              "DocumentMoniker": "D:\\Portfolio\\UCA\\Year 3\\Advanced Games Programming\\3\\dsa-SiddPlus\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp",
               "RelativeDocumentMoniker": "ConsoleApplication1\\ConsoleApplication1.cpp",
-              "ToolTip": "C:\\Users\\2304613\\Downloads\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp",
+              "ToolTip": "D:\\Portfolio\\UCA\\Year 3\\Advanced Games Programming\\3\\dsa-SiddPlus\\ConsoleApplication1\\ConsoleApplication1\\ConsoleApplication1.cpp",
               "RelativeToolTip": "ConsoleApplication1\\ConsoleApplication1.cpp",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-16T09:32:41.065Z",
               "EditorCaption": ""
