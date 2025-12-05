@@ -33,3 +33,7 @@ Replay Logic: The introduction of the "Play again" option required passing a ref
 Handling Endings (isEnding): I had to implement distinct logic in showNode and playStory specifically for leaf nodes. This separation was necessary because ending nodes do not present story choices (next is empty); instead, they present the fixed "Play again/Quit" prompt, triggering the specific replay or exit behavior mentioned above. This required careful branching (if (node->isEnding)) to avoid treating an ending screen like a normal story junction.
 
 Input Robustness: As this is a basic console application, ensuring the user enters a valid integer input (a number between 1 and the number of available options) was crucial. The current implementation includes a basic check for validity and re-prompts the user if the input is outside the expected range, preventing array index out-of-bounds errors when accessing node->next.
+
+## Game
+
+![DSA GIF](DSA.gif)
